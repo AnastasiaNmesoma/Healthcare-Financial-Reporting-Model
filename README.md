@@ -51,6 +51,9 @@ It also improved performance in Power BI by reducing filter ambiguity and creati
 > The Draw.io model
 <img width="653" height="395" alt="Screenshot 2025-10-11 180550" src="https://github.com/user-attachments/assets/60f07442-ee0f-4354-8238-3a83fa99f4d1" />
 
+## License
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) - for personal and educational use only.
+
 ## Let’s Connect
 
 - [🌐Portfolio Website](https://anastasia-nmesoma-data-a-63ujnfs.gamma.site/)
